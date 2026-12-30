@@ -2,7 +2,7 @@
 
 ###
 
-<img data-importer="image" align="right" height="150" src="https://github.com/yoren6917/gambar/blob/main/doomsd.gif"  />
+<img data-importer="image" align="right" height="150" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXNjejFzMmFqYWh1Nmh4cnJhNGFmMWJlOXNyeHo4cjg3dnpyajFuMyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/f8zWPGfXhEdri7QHoF/giphy.gif"  />
 
 ###
 
