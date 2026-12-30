@@ -2,7 +2,7 @@
 
 ###
 
-<img data-importer="image" align="right" height="150" src="https://imgur.com/a/yEXxNTE"  />
+<img data-importer="image" align="right" height="150" autoplay src="https://imgur.com/a/yEXxNTE"  />
 
 ###
 
