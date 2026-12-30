@@ -1,4 +1,4 @@
-<h2 data-importer="text" align="left">Hi 👋! My name is Tyo and I'm iron-man, from Australia</h2>
+<h2 data-importer="text" align="left">Hi 👋! My name is Tyo and I am iron-man, from Australia</h2>
 
 ###
 
