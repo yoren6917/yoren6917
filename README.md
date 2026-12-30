@@ -2,7 +2,7 @@
 
 ###
 
-<img data-importer="image" align="right" height="150" autoplay src="./doom.gif"  />
+<img data-importer="image" align="right" height="150" autoplay src="https://github.com/yoren6917/gambar/blob/main/doom.gif"  />
 
 ###
 
